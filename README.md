@@ -12,6 +12,40 @@ The application allows users to enter patient information and receive predicted 
 
 ---
 
+# 📸 Project Preview
+
+## 🏠 Project Overview
+
+The application's home page provides an intuitive interface for navigating through the project and exploring its features.
+
+![Project Overview](assets/project_overview.png.png)
+
+---
+
+## 📊 Exploratory Data Analysis (EDA)
+
+Comprehensive data analysis and visualizations used to understand the relationships between features and medical insurance charges.
+
+![EDA](assets/eda.png.png)
+
+---
+
+## 🤖 Model Training & Comparison
+
+Comparison of multiple Machine Learning regression models based on evaluation metrics and performance visualizations.
+
+![Model Training & Comparison](assets/train_compare_models.png.png)
+
+---
+
+## 💰 Medical Cost Prediction
+
+Predict medical insurance charges by entering patient information through an interactive Streamlit interface.
+
+![Predict Charges](assets/predict_charges.png.png)
+
+---
+
 ## 🚀 Features
 
 - Interactive Streamlit Dashboard
@@ -54,8 +88,14 @@ Training and testing performance are compared using clear visualizations.
 
 ## 📁 Project Structure
 
-```
+```text
 Medical Cost Personal Project/
+│
+├── assets/
+│   ├── project_overview.png
+│   ├── eda.png
+│   ├── train_compare_models.png
+│   └── predict_charges.png
 │
 ├── app/
 ├── data/
@@ -95,7 +135,7 @@ The model uses the following input features:
 - Smoker
 - Region
 
-Target:
+**Target:**
 
 - Medical Insurance Charges
 
@@ -125,27 +165,27 @@ Clone the repository
 git clone https://github.com/yourusername/Medical-Cost-Prediction.git
 ```
 
-Go to project directory
+Go to the project directory
 
 ```bash
 cd Medical-Cost-Prediction
 ```
 
-Create virtual environment
+Create a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate environment
+Activate the environment
 
-Windows
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-Install requirements
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -159,19 +199,13 @@ streamlit run main.py
 
 ---
 
-## 📷 Application Preview
-
-You can add screenshots here after uploading them.
-
----
-
 ## 📌 Future Improvements
 
 - Hyperparameter tuning
 - Model explainability (SHAP)
 - Save prediction history
 - Export prediction reports
-- Deploy online using Streamlit Cloud
+- Deploy using Streamlit Community Cloud
 - Add user authentication
 
 ---
@@ -193,6 +227,6 @@ Interested in:
 
 ---
 
-## ⭐ If you like this project
+## ⭐ Support
 
-Give it a ⭐ on GitHub!
+If you found this project useful, please consider giving it a ⭐ on GitHub!
