@@ -66,10 +66,10 @@ The project currently includes:
 - Multiple Linear Regression
 - Decision Tree Regressor
 - Random Forest Regressor
-- XGBoost Regressor ✅
-- LightGBM Regressor ✅
+- XGBoost Regressor
+- LightGBM Regressor
 
-> **SVR has been removed** due to lower performance compared to the other models.
+> **Support Vector Regression (SVR) has been removed** due to lower performance compared to the other models.
 
 ---
 
@@ -143,16 +143,16 @@ The model uses the following input features:
 
 ## 🎯 Recent Updates
 
-### ✅ Version 2.0
+### Version 2.0
 
-- Added **LightGBM Regressor**
-- Added **XGBoost Regressor**
-- Removed **Support Vector Regression (SVR)**
+- Added LightGBM Regressor
+- Added XGBoost Regressor
+- Removed Support Vector Regression (SVR)
 - Improved project organization
 - Improved code readability
 - Enhanced model comparison charts
 - Enhanced prediction results page
-- Better UI styling
+- Improved UI design
 - Cleaner project architecture
 
 ---
@@ -179,13 +179,11 @@ python -m venv .venv
 
 Activate the environment
 
-**Windows**
-
 ```bash
 .venv\Scripts\activate
 ```
 
-Install dependencies
+Install the required packages
 
 ```bash
 pip install -r requirements.txt
@@ -202,7 +200,7 @@ streamlit run main.py
 ## 📌 Future Improvements
 
 - Hyperparameter tuning
-- Model explainability (SHAP)
+- Model explainability using SHAP
 - Save prediction history
 - Export prediction reports
 - Deploy using Streamlit Community Cloud
@@ -216,7 +214,7 @@ streamlit run main.py
 
 Computer Science Student
 
-Specializing in Artificial Intelligence & Data Science
+**Specializing in Artificial Intelligence & Data Science**
 
 Interested in:
 
