@@ -18,7 +18,7 @@ The application allows users to enter patient information and receive predicted 
 
 The application's home page provides an intuitive interface for navigating through the project and exploring its features.
 
-![Project Overview](assets/project_overview.png.png)
+![Project Overview](assets/project_overview.png)
 
 ---
 
@@ -26,7 +26,7 @@ The application's home page provides an intuitive interface for navigating throu
 
 Comprehensive data analysis and visualizations used to understand the relationships between features and medical insurance charges.
 
-![EDA](assets/eda.png.png)
+![EDA](assets/eda.png)
 
 ---
 
@@ -34,7 +34,7 @@ Comprehensive data analysis and visualizations used to understand the relationsh
 
 Comparison of multiple Machine Learning regression models based on evaluation metrics and performance visualizations.
 
-![Model Training & Comparison](assets/train_compare_models.png.png)
+![Model Training & Comparison](assets/train_compare_models.png)
 
 ---
 
@@ -42,7 +42,7 @@ Comparison of multiple Machine Learning regression models based on evaluation me
 
 Predict medical insurance charges by entering patient information through an interactive Streamlit interface.
 
-![Predict Charges](assets/predict_charges.png.png)
+![Predict Charges](assets/predict_charges.png)
 
 ---
 
